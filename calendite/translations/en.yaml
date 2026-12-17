@@ -1,10 +1,10 @@
 configuration:
   assistant_server:
     name: "Assistant Server (MCP)"
-    description: "Lets AI assistants, such as Assist, read your calendar, and edit it if you chose Read And Edit when linking. Off until you turn it on."
+    description: "Lets AI assistants in Home Assistant read each linked calendar, and change it where its owner allows. Off until you turn it on."
   relay:
     name: "Relay"
     description: "The relay your phone uses. Leave as it is unless you run your own."
   wait_for_phone_after_restart:
     name: "Wait For Your Phone After A Restart"
-    description: "Keeps the calendar locked after every restart until your phone unlocks it. Safer, but automations have no calendar until then."
+    description: "Keeps each calendar locked after every restart until its owner's phone unlocks it. Safer, but automations have no calendar until then."

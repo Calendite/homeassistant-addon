@@ -1,7 +1,14 @@
+## 0.2.0
+
+- Everyone in a home links their own phone, from their own Home Assistant account, and gets their
+  own device.
+- Calendar Item and Tag triggers now fire: the app sends every start, end and alert time for the
+  coming eight days, repeats included.
+- Wait For Your Phone After A Restart and the Assistant Server work.
+- Home Assistant finds the app by itself, and the app installs and updates its integration.
+- Only Home Assistant can ask for your calendar; other apps on the same machine are refused.
+
 ## 0.1.0
 
-- First public release: the link page, and a `/state` endpoint with day-level sensors (today's
-  first/last alarm and notification) per linked person. No devices, entities or automation
-  triggers yet — those come from a separate integration, not distributed yet (see DOCS.md).
-- `Assistant Server (MCP)` and `Wait For Your Phone After A Restart` are present as options but
-  not implemented; turning either on only logs a warning.
+Never released. Built for testing only, before the changes above closed two ways another app on the
+same machine could read a calendar or act as a Home Assistant user. Its image is not to be used.
