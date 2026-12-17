@@ -1,6 +1,9 @@
 name: "Calendite"
 description: "Your Calendite calendar in Home Assistant: triggers for automations, and an assistant endpoint."
-version: "0.2.0"
+# The latest released Calendite app version; a rebuild of this app alone before the next app
+# release adds a fourth number (1.0.5.1), like the app's hotfix tags. Not VERSION on main, which
+# after a release already names the next, unreleased one.
+version: "1.0.5"
 slug: "calendite"
 url: "https://calendite.com"
 # Pulled ready-built; the app's source is not in this repository.
@@ -33,6 +36,7 @@ map:
 backup_exclude:
   - people/*/vault
   - people/*/vault.key
+  - assistant-oauth.json
 options:
   assistant_server: false
   relay: "https://relay.calendite.com"

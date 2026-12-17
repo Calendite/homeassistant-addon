@@ -85,13 +85,16 @@ If you linked before turning this on, your page asks you to scan once, so your p
 
 **Assistant Server (MCP).** Lets AI assistants in Home Assistant read your calendar, and change it if you allow that. Off until you turn it on. Then, for each person linked:
 
-1. **Settings**, then **Devices & Services** shows **Model Context Protocol** as discovered, one for each person, named like *Calendite (Robert)*. Tap **Add**.
-2. In the settings of an AI conversation agent that can control Home Assistant (OpenAI, Anthropic, Google Generative AI or Ollama, for example), choose that Calendite entry under the tools it may use.
-3. Choose that agent for a voice assistant under **Settings**, then **Voice Assistants**.
+1. **Settings**, then **Devices & Services** shows **Model Context Protocol** as discovered, one for each person. Tap **Add** on yours.
+2. Home Assistant asks for **Application Credentials**. Open **Calendite** in the sidebar: the **Assistants** card shows a **Client ID** and a **Client Secret**. Copy both in. (Someone in your home who has done this already can pick the same credentials instead.)
+3. A window opens on your own Calendite page, asking to let Home Assistant's assistants use your calendar. Tap **Allow**. The entry appears as *Calendite (your name)*.
+4. In the settings of an AI conversation agent that can control Home Assistant (OpenAI, Anthropic, Google Generative AI or Ollama, for example), choose that Calendite entry under the tools it may use, and choose that agent for a voice assistant under **Settings**, then **Voice Assistants**.
 
 Home Assistant's own built-in agent does not use these tools.
 
-Each person chooses on their own page what assistants may do with their calendar: **Read Only** (the default) or **Read And Edit**. The change applies the next time an assistant connects.
+Each person allows only their own calendar: the page refuses to approve anyone else's, and unlinking ends every assistant's access to it.
+
+**Read Only or Read And Edit.** The Assistants card on your page chooses what assistants may do with your calendar: **Read Only** (the default) or **Read And Edit**. A change applies the next time an assistant connects. For now the choice is made here; once Calendite on your phone asks this when you link, your phone's answer will decide instead.
 
 If you turn the Assistant Server off again, delete the Calendite entries under Model Context Protocol by hand.
 
@@ -99,7 +102,7 @@ If you turn the Assistant Server off again, delete the Calendite entries under M
 
 Your calendar travels from your phone end-to-end encrypted, and no one at Calendite can read it.
 
-Here it is decrypted so automations can use it. Only Home Assistant can ask for it: other apps on this machine are refused.
+Here it is decrypted so automations can use it. Only Home Assistant can ask for it: other apps on this machine are refused, and an assistant needs your own approval.
 
 Unless **Wait For Your Phone After A Restart** is on, anyone who can read Home Assistant's storage can read the calendars on it. Backups leave the calendars and their keys out, so a restored backup comes back with nobody linked, and each person links again.
 
